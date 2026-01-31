@@ -1,0 +1,11 @@
+[
+  {
+    "id": "APT_1769781367577_128",
+    "doctorId": "DOC_1769781343868_60",
+    "patientName": "Dheemanth",
+    "patientContact": "9482020334",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "status": "booked"
+  }
+]

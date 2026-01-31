@@ -1,0 +1,18 @@
+[
+  {
+    "id": "DOC_1769781343868_60",
+    "name": "Dr.poorvaj",
+    "specialization": "Cardiolagy",
+    "timeSlots": [
+      {
+        "startTime": "10:00",
+        "endTime": "12:00",
+        "maxPatients": 10,
+        "currentPatients": 1,
+        "appointmentIds": [
+          "APT_1769781367577_128"
+        ]
+      }
+    ]
+  }
+]

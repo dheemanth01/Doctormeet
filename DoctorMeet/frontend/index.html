@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoctorMeet - Online Appointment System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">
+                    <span class="logo-icon">🏥</span>
+                    DoctorMeet
+                </h1>
+                <p class="tagline">Your Health, Our Priority</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            
+            <!-- Notification Section -->
+            <section class="notification-section" id="notificationSection">
+                <h2 class="section-title">🔔 Live Availability Status</h2>
+                <div id="notificationContainer" class="notification-container">
+                    <div class="loading">Loading notifications...</div>
+                </div>
+            </section>
+
+            <!-- Admin Panel -->
+            <section class="admin-section glass-card">
+                <h2 class="section-title">👨‍⚕️ Admin Panel - Add Doctor</h2>
+                <form id="addDoctorForm" class="doctor-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="doctorName">Doctor Name</label>
+                            <input type="text" id="doctorName" required placeholder="e.g., Dr. Sarah Smith">
+                        </div>
+                        <div class="form-group">
+                            <label for="specialization">Specialization</label>
+                            <input type="text" id="specialization" required placeholder="e.g., Cardiologist">
+                        </div>
+                    </div>
+                    
+                    <div class="time-slots-section">
+                        <h3>Available Time Slots</h3>
+                        <div id="timeSlotsContainer">
+                            <!-- Time slots will be added here dynamically -->
+                        </div>
+                        <button type="button" id="addTimeSlotBtn" class="btn btn-secondary">+ Add Time Slot</button>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Add Doctor</button>
+                </form>
+            </section>
+
+            <!-- Available Doctors -->
+            <section class="doctors-section">
+                <h2 class="section-title">📋 Available Doctors</h2>
+                <div id="doctorsContainer" class="doctors-grid">
+                    <div class="loading">Loading doctors...</div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-btn">&times;</span>
+            <h2>Book Appointment</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Doctor</label>
+                    <p id="modalDoctorName" class="modal-info"></p>
+                </div>
+                <div class="form-group">
+                    <label>Time Slot</label>
+                    <p id="modalTimeSlot" class="modal-info"></p>
+                </div>
+                <div class="form-group">
+                    <label for="patientName">Your Name</label>
+                    <input type="text" id="patientName" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="patientContact">Contact Number</label>
+                    <input type="tel" id="patientContact" required placeholder="Enter your phone number">
+                </div>
+                <button type="submit" class="btn btn-primary">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 DoctorMeet. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
